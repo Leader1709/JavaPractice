@@ -701,3 +701,35 @@
 //     }
 // }
 
+enum Status
+{
+    Running, Failed, Pending, Success;
+}
+
+public class Demo
+{
+    public static void main(String args[])
+    {
+        int i=5;
+        Status s = Status.Pending;
+
+        if(s==Status.Running)
+        {
+            System.out.println("The status is Running");
+        }
+        else if(s==Status.Failed)
+        {
+            System.out.println("The status is Failed");
+        }
+        else if(s==Status.Pending)
+        {
+            System.out.println("The status is Pending");
+        }
+        else if(s==Status.Success)
+        {
+            System.out.println("The status is Success");
+        }
+
+        System.out.println(s.ordinal()); // it will return the index of the enum value
+    }
+}
