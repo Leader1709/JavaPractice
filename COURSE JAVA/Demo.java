@@ -701,35 +701,96 @@
 //     }
 // }
 
-enum Status
-{
-    Running, Failed, Pending, Success;
-}
+// enum Status
+// {
+//     Running, Failed, Pending, Success;
+// }
 
-public class Demo
-{
-    public static void main(String args[])
-    {
-        int i=5;
-        Status s = Status.Pending;
+// public class Demo
+// {
+//     public static void main(String args[])
+//     {
+//         int i=5;
+//         Status s = Status.Pending;
 
-        if(s==Status.Running)
-        {
-            System.out.println("The status is Running");
-        }
-        else if(s==Status.Failed)
-        {
-            System.out.println("The status is Failed");
-        }
-        else if(s==Status.Pending)
-        {
-            System.out.println("The status is Pending");
-        }
-        else if(s==Status.Success)
-        {
-            System.out.println("The status is Success");
-        }
+//         if(s==Status.Running)
+//         {
+//             System.out.println("The status is Running");
+//         }
+//         else if(s==Status.Failed)
+//         {
+//             System.out.println("The status is Failed");
+//         }
+//         else if(s==Status.Pending)
+//         {
+//             System.out.println("The status is Pending");
+//         }
+//         else if(s==Status.Success)
+//         {
+//             System.out.println("The status is Success");
+//         }
 
-        System.out.println(s.ordinal()); // it will return the index of the enum value
-    }
-}
+//         System.out.println(s.ordinal()); // it will return the index of the enum value
+//     }
+// }
+
+// @Deprecated 
+// class A 
+// {
+//     public void showTheDetailsWhichBelongsToThisClass()
+//     {
+//         System.out.println("in A Show");
+//     }
+
+// }
+// class B extends A
+// {
+//     @Override 
+//     public void showTheDetailsWhichBelongsToThisClass()
+//     {
+//         System.out.println("in B Show");
+//     }
+// }
+
+// public class Demo
+// {
+//     public static void main(String args[])
+//     {
+//         A obj = new B(); // upcasting
+//         obj.showTheDetailsWhichBelongsToThisClass(); // it will call the method of class B because the object is of class B
+//     }
+// }
+
+//  interface - An interface is a collection of abstract methods. A class implements an interface, thereby inheriting the abstract methods of the interface. An interface is a blueprint of a class. It has static constants and abstract methods. The interface in Java is a mechanism to achieve abstraction. There can be only abstract methods in the Java interface, not method body. It is used to achieve abstraction and multiple inheritance in Java.
+
+// @FunctionalInterface 
+// interface A  // functional interface is an interface that has only one abstract method. It can have multiple default or static methods. It can be used as a lambda expression. It can be used to achieve functional programming in Java.
+// {
+//     void show(int i);//   // abstract method
+// }
+// public class Demo
+// {
+//     public static void main(String args[])
+//     {
+//         // A obj =new A() // annonymous class
+//         // {
+//         //     public void show() // overriding the method of interface A
+//         //     {
+//         //         System.out.println("in A Show");
+//         //     }
+//         // };
+//         // obj.show(); // it will call the method of class A because the object is of class A
+
+//         // A obj = () -> System.out.println("in A Show"); // lambda expression
+//         // obj.show(); // it will call the method of class A because the object is of class A
+
+//         A obj =i -> System.out.println("in A Show" + i); // lambda expression with parameter
+//         obj.show(5); // it will call the method of class A because the object is of class A
+//     }
+
+
+// }
+
+
+
+@FunctionalInterface 
